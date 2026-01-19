@@ -1,0 +1,2826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav class="max-w-7xl mx-auto">
+      <img class="" src="https://olcha.uz/uploads/advertising/images/top/CFq92oqp7cNK15Q1KRQvIaQkko9KSCTrkPolR98n.jpg"
+        alt="Top banner" />
+    </nav>
+        <nav class="bg-red-600">
+      <div class="max-w-7xl mx-auto px-4 flex items-center justify-between h-16 text-white text-sm">
+        <div class="flex items-center gap-3">
+          <button class="border-2 border-white rounded-lg px-3 py-1 hover:bg-white hover:text-red-600 transition">
+            0% Muddatli to'lov
+          </button>
+          <button class="border-2 border-white rounded-lg px-3 py-1 hover:bg-white hover:text-red-600 transition">
+            Chegirmalar
+          </button>
+          <button class="border-2 border-white rounded-lg px-3 py-1 hover:bg-white hover:text-red-600 transition">
+            Yutuqli o'yinlar
+          </button>
+          <a href="#" class="hover:underline"> Sayt xaritasi </a>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <span class="font-semibold text-sm">+998 (71) 202 202 1</span>
+
+          <button class="border-2 border-white rounded-lg px-3 py-1 hover:bg-white hover:text-red-600 transition">
+            olcha da soting
+          </button>
+
+          <div class="flex gap-2 border-l border-r px-3 text-sm">
+            <button class="hover:underline">Ўз</button>
+            <button class="hover:underline">Oz</button>
+            <button class="hover:underline">Рус</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <nav class="mt-8 max-w-7xl mx-auto px-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-[20px]">
+          <a href="./index.html">
+            <img class="w-[130px]" src="https://olcha.uz/_nuxt/plus.lRzD4Jf7.png" alt="Olcha logo" />
+          </a>
+
+          <button class="border-2 rounded-lg p-2">
+            <img class="w-[104px]" src="./img.header/Screenshot 2025-12-28 122737.png" alt="Katalog" />
+          </button>
+        </div>
+
+        <!-- <button class="flex items-center bg-gray-100 w-[680px] h-[50px] rounded-lg">
+          <input class="ml-4 flex-1 text-sm bg-transparent outline-none" placeholder="Katalog bo‘yicha qidirish"
+            type="text" />
+          <div class="mr-2 bg-red-600 w-[56px] h-[40px] rounded-md flex items-center justify-center">
+            <img class="w-[26px] h-[26px]" src="./img.header/search (1).png" alt="Search" />
+          </div>
+        </button> -->
+
+                
+<!-- katalok qdruvsi -->
+  <button id="openModal" class="flex items-center bg-gray-100 w-[680px] h-[50px] rounded-lg">
+    <input class="ml-4 flex-1 text-sm bg-transparent outline-none" placeholder="Katalog bo‘yicha qidirish"
+      type="text" disabled />
+    <div class="mr-2 bg-red-600 w-[56px] h-[40px] rounded-md flex items-center justify-center">
+      <img class="w-[26px] h-[26px]" src="./img.header/search (1).png" alt="Search" />
+    </div>
+  </button>
+   
+  
+  <div id="modal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+    <div class="bg-white w-[1300px] h-[700px] m-auto rounded-xl p-6 relative">
+
+     
+      <button id="closeModal" class=" w-[10px] absolute top-3 right-3 text-gray-500 hover:text-gray-800 text-xl">&times;</button>
+
+     <!-- qdru chiqadi -->
+      <input
+        id="searchInput"
+        type="text"
+        placeholder="Mahsulot qidiring..."
+        class="w-full p-3 border rounded-lg outline-none mb-4"
+      />
+
+      <!-- Kartochkalar chiqadigan div -->
+      <div id="productsContainer" class="grid grid-cols-2 md:grid-cols-3 gap-4 max-h-[600px] overflow-y-auto">
+
+      </div>
+    </div>
+  </div>
+
+        <div class="flex gap-5 text-xs">
+          <a href="#" class="flex flex-col items-center gap-1">
+            <img class="w-[22px] h-[22px]" src="./img.header/stats.png" alt="" />
+            <span>Taqqoslash</span>
+          </a>
+
+          <a href="./sevimlilar.html" class="flex flex-col items-center gap-1">
+            <img class="w-[22px] h-[22px]" src="./img.header/heart-svgrepo-com.svg" alt="" />
+            <span>Sevimlilar</span>
+          </a>
+
+          <a href="./korzinka.html" class="flex flex-col items-center gap-1">
+            <img class="w-[22px] h-[22px]" src="./img.header/cart-shopping-svgrepo-com.svg" alt="" />
+            <span>Savatcha</span>
+          </a>
+
+          <a href="#" class="flex flex-col items-center gap-1">
+            <img class="w-[22px] h-[22px]" src="./img.header/user-alt-1-svgrepo-com.svg" alt="" />
+            <span>Kirish</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+    </header>
+
+
+
+
+<section class=" flex  m-auto max-w-[1600px] ">
+  <div class="relative w-[1000px] h-[500px] md:h-[400px] overflow-hidden mt-[29px] ml-[100px]     ">
+    <img src="https://olcha.uz/image/original/sliders/ru/cdn_1/2025-12-18/oNNjhDUhfuKVxH7vYiOy9gR5bIGN6sNPdK7rzRTM6MyvmqZIIGhg1Cn72nbr.jpg"  
+         class="absolute inset-0 w-full h-full object-cover slide transition-opacity duration-1000 rounded-[40px]" >
+         
+    <img src="https://olcha.uz/image/original/sliders/ru/cdn_1/2025-12-25/lIjzFI0MqSMmLXzDMBLsINkcCsW4HhKHzhaxZendZPBAeBs0NPeR2ZvgWdKc.jpg" 
+         class="absolute inset-0 w-full h-full object-cover slide transition-opacity duration-1000 rounded-[40px]">
+         
+    <img src="https://olcha.uz/image/original/sliders/ru/cdn_1/2025-12-16/VXMBHR5yjB7YIaHJUxncRp3J95jrz1grPaXf8gbiBcUeWJZQBPhf1iKeBmCN.jpg" 
+         class="absolute inset-0 w-full h-full object-cover slide transition-opacity duration-1000 rounded-[40px]">
+
+
+    <button id="prev" class="absolute top-1/2 left-4 transform -translate-y-1/2 bg-black bg-opacity-50 text-white px-3 py-1 rounded">❮</button>
+
+ 
+    <button id="next" class="absolute top-1/2 right-4 transform -translate-y-1/2 bg-black bg-opacity-50 text-white px-3 py-1 rounded">❯</button>
+</div>
+
+
+
+
+
+<div id="card" class="bg-white border-2 border-red-500 rounded-xl w-[300px] h-[350px] p-4 mt-[50px] ml-[20px]">
+
+    <div class="flex justify-between items-center">
+      <h2 class="font-bold text-lg">Kun mahsuloti</h2>
+
+      <!-- TIMER DIV -->
+      <div id="timer" class="flex gap-1 text-sm font-mono">
+        <span class="bg-gray-200 px-2 py-1 rounded" id="h">00</span> :
+        <span class="bg-gray-200 px-2 py-1 rounded" id="m">00</span> :
+        <span class="bg-gray-200 px-2 py-1 rounded" id="s">00</span>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+<!-- dumola slyper -->
+<section class="">
+<div class="relative mt-[20px] max-w-[1350px] mx-auto">
+  <button onclick="prevSlide()"
+    class="absolute left-[-20px] top-1/2 -translate-y-1/2 z-10 bg-white shadow p-2 rounded-full">
+    ❮
+  </button>
+
+  <button onclick="nextSlide()"
+    class="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white shadow p-2 rounded-full">
+    ❯
+  </button>
+  <div class="overflow-hidden">
+    <div id="slider" class=" flex  gap-[10px] transition-transform duration-500 ">
+
+      <div class="w-[120px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/B1NA6mAiwsmrVapt6VbrdvPPIllRV2EnjtNEuUvSPhHoZ2beOWGv616dhaKj.png">
+        <p class="text-[14px] font-semibold">Televizor, foto-video va audio</p>
+      </div>
+
+      <div class="w-[120px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/n4H7uKvN0pFwsYXSs66rsdUdHxGiRCWn8JVt9O0Qt1ecNl1fOEDJ7j0BHj81.png">
+        <p class="text-[14px] font-semibold">Noutbuk, printer, kompyuterlar</p>
+      </div>
+
+      <div class="w-[120px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/K83YTs4SqPeI3Ohx1lN0bDnbiV1Z9EnwZHMr2HsjIlDhmT48cBgn4C0Ve9Br.png">
+        <p class="text-[14px] font-semibold">Smartfon, telefon, gadjet, aksessuarlar</p>
+      </div>
+
+      <div class="w-[120px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/yfGs0HUuX5wKnXwPbOyEswpZFzzGhmHdpptTriBTKm01HUxMqTBEg1QA2CQr.png">
+        <p class="text-[14px] font-semibold">Maishiy texnika</p>
+      </div>
+
+      <div class="w-[120px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/eCJj0q3ixqzqS3xvZhnMSQnYC1SLTnLB475I5l5ltz6rxi9rUmYauATe5Pa6.png">
+        <p class="text-[14px] font-semibold">Barchasi oshxona uchun</p>
+      </div>
+
+      <div class="w-[120px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/D1UNIE2gMBYHkx9XQl452O6I2jtQOpD4kvhOWQCtr9fuPliQWVSAkN9YXjiQ.png">
+        <p class="text-[14px] font-semibold">Sport anjomlari</p>
+      </div>
+
+      <div class="w-[120px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/Lio8FefcAG352o0hPeqHDkd7TVlr2NQ4ljQAQziRlTjWOz08RiB1fncFbe2D.png">
+        <p class="text-[14px] font-semibold">Go‘zallik va salomatlik</p>
+      </div>
+
+      <div class="w-[140px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img class="w-[100px] mx-auto" src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/xrGNIS4zILNfb5qMXC0nvDLo09QuwdrdXYEKqn7UOEI9PndrjYR1BNX6CQbA.png">
+        <p class="text-[14px] font-semibold">Avto jihozlar</p>
+      </div>
+
+      <div class="w-[140px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img class="w-[100px] mx-auto" src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/ZiWkDeTfCnCNHDWZnu0xXtxwkZ6Qe3embHveXzJVRXfdnaJB5sRsnJiU22vS.png">
+        <p class="text-[14px] font-semibold">Barchasi ofis, uy va bog‘ uchun</p>
+      </div>
+
+      <div class="w-[140px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img class="w-[100px] mx-auto" src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/e6S4NLdIceYAv1zDvwHPVHFWSEMMgUxMwbOjThhsguSxVUKTY6yKbXvwOJ6M.png">
+        <p class="text-[14px] font-semibold">Bolalar uchun o‘yinchoq va mahsulotlar</p>
+      </div>
+
+      <div class="w-[120px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/adqzcIrhpWBLdv7My9MHp7DblhCNpQg2KkpsoeRQZdvKe5OR01jO2oXkKgcn.png">
+        <p class="text-[14px] font-semibold">Mebel</p>
+      </div>
+
+      <div class="w-[120px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/H36mM5MMLXtOjeOWB3Qm4FVp2ePbeijqE7VciIfLRsU5E4AAoPmf9avFASAg.png">
+        <p class="text-[14px] font-semibold">Geymerlar uchun</p>
+      </div>
+
+       <div class="w-[120px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/ioFNdT48mMJa0ARcbtJXbnLZN8CUB9x09SFDzFv06MJXreLROUEhytRsKavH.png">
+        <p class="text-[14px] font-semibold">Barchasi ta’mirlash va qurilish uchun</p>
+      </div>
+
+       <div class="w-[120px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/ffn8LREBuqMNdbVFBdddB9BtV9eUM3IygL94CozDRxgwgjQiAyzfPtyWWkQe.png">
+        <p class="text-[14px] font-semibold">Elektrotransport</p>
+      </div>
+
+       <div class="w-[120px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/cBKUy2UyHjgTu7n0E4ZEtbo1Priwsl5oynQrRtxl6MixwxwknCUbTfyDJiKx.png">
+        <p class="text-[14px] font-semibold"> Sovg‘alar va suvenirlar</p>
+      </div>
+
+      
+       <div class="w-[120px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img src="https://olcha.uz/image/128x128/category/cdn_1/2025-07-25/A9eWGKhQVZyE7sJ26GQr6aMkKfSEpSSUV101c41TusMRfzL2AtkcYPrKxDy7.png">
+        <p class="text-[14px] font-semibold">Uy hayvonlari uchun materiallar</p>
+      </div>
+
+      
+      
+       <div class="w-[120px] shrink-0 text-center transition-all duration-500 ease-out hover:scale-110">
+        <img src="https://olcha.uz/image/128x128/category/cdn_1/2025-07-05/fGTapfZMA233dXa0tw6Xv0ZljhH33B2BJS35JCMtoNr2txOwAlPrE9nPqfMq.png">
+        <p class="text-[14px] font-semibold">Olcha dan taklif</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+<!-- ham arzon joy -->
+
+<div class="relative mt-[20px] max-w-[1350px] mx-auto  ">
+  <div class="flex items-center justify-center">
+<img class=" transition-all duration-500 ease-out hover:scale-110  max-w-[1300px]" src="https://olcha.uz/image/original/homePage/cdn_1/2025-07-19/OG8bQOaXW0Zmm1zEZJf5GDs6D20SyP3cTpRfJL10utv6M1UmjZGLNy7KeYRs.jpg" alt="">
+  </div>
+</div>
+
+
+<!-- tegi arzonni -->
+   <div class="">
+<div class=" ">
+<div class=" absolute w- left-[110px] top-[938px] w-[300px]   px-4 py-2 rounded-lg    ">
+     
+  <div class="bg-white rounded-xl p-4 flex gap-4 relative mt-[20px] w-[350px] h-[215px]  ">
+      <span class="absolute top-2 left-2 bg-red-600 text-white text-xs px-2 py-1 rounded">
+        -1%
+      </span>
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-30/k3YHPrYI0dUJSP0yReIGOJcbVj5zezqYhOJnAADF8rlnrGn2BXg4elL0695y.jpg"
+        class="w-28 h-36 object-cover rounded"
+      />
+      <div class="flex flex-col justify-between">
+        <div>
+          <h3 class="text-sm font-semibold">
+            Samsung Galaxy S24 U 12/256 GB Titan kulrang
+          </h3>
+        </div>
+        <div>
+          <p class="text-red-600 font-bold text-lg">
+            11 186 010 so'm
+          </p>
+          <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded mt-1">
+            1 311 000 so'm x 12 oy
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="bg-white rounded-xl p-4 flex gap-4 relative mt-[20px] w-[350px] h-[215px]">
+      <div></div>
+      <span class="absolute top-2 left-2 bg-red-600 text-white text-xs px-2 py-1 rounded ">
+        -1%
+      </span>
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-30/k3YHPrYI0dUJSP0yReIGOJcbVj5zezqYhOJnAADF8rlnrGn2BXg4elL0695y.jpg"
+        class="w-28 h-36 object-cover rounded"
+      />
+      <div class="flex flex-col justify-between">
+        <div>
+          <h3 class="text-sm font-semibold">
+            Samsung Galaxy S24 U 12/256 GB Titan kulrang
+          </h3>
+        </div>
+        <div>
+          <p class="text-red-600 font-bold text-lg">
+            11 186 010 so'm
+          </p>
+          <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded mt-1">
+            1 311 000 so'm x 12 oy
+          </span>
+        </div>
+
+      </div>
+    </div>
+      </div>
+  
+     
+</div>
+
+
+  <div class="w-[1300px] mx-auto h-[500px]  gap-6 bg-red-600 p-6 rounded-xl justify-items-center flex ">
+<div class="flex gap-[20px] relative left-[360px]  " >
+    <!-- 3-rasm -->
+<div class="bg-white rounded-2xl p-4 relative  flex-col w-[280px] h-[450px]   ">
+  <span class="absolute top-3 left-3 bg-red-600 text-white text-xs px-2 py-1 rounded-md z-20">
+    -17%
+  </span>
+  <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+<button
+  class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+>
+  ♡
+</button>
+  <div class="relative group mt-4">
+
+    <img
+      src="https://olcha.uz/image/220x220/products/supplier/stores/1/2023-09-05/ET18UK96Uz4hpSuE9xUIQoKTcoVeT9dXqkTcdOROl4dWqlJhRi3bGhmbpD1K.jpg"
+      class="mx-auto h-52 object-contain relative z-10"
+    />
+    <div
+      class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+    ></div>
+
+  </div>
+  <p class="mt-3 text-sm">
+    Huawei nova 11 8/256 GB Green
+  </p>
+  <p class="text-red-600 font-bold text-lg mt-1">
+    3 240 000 so'm
+  </p>
+  <p class="text-gray-400 line-through text-sm">
+    3 900 000 so'm
+  </p>
+  <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+    380 000 so'm x 12 oy
+  </span>
+
+  <div class="mt-auto pt-4 flex gap-2">
+    <button class="border border-gray-400 rounded-lg px-3">🛒</button>
+
+    <button
+      class="border border-red-500 text-red-500 rounded-lg px-4 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+    >
+      Muddatli to'lov
+    </button>
+  </div>
+
+</div>
+<div class="bg-white rounded-2xl p-4 relative  flex-col w-[280px] h-[450px]  ">
+  <span class="absolute top-3 left-3 bg-red-600 text-white text-xs px-2 py-1 rounded-md z-20">
+    -17%
+  </span>
+  <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+<button
+  class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+>
+  ♡
+</button>
+  <div class="relative group mt-4">
+
+    <img
+      src="https://olcha.uz/image/220x220/products/supplier/stores/1/2023-09-05/t8jAi1x9RKa6pWGEajlnj6qIYjxEdGn8pgTAxGv0POcJeATULnwVyqkUKzw5.jpg"
+      class="mx-auto h-52 object-contain relative z-10"
+    />
+    <div
+      class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+    ></div>
+
+  </div>
+  <p class="mt-3 text-sm">
+    Huawei nova 11 8/256 GB Green
+  </p>
+  <p class="text-red-600 font-bold text-lg mt-1">
+    3 240 000 so'm
+  </p>
+  <p class="text-gray-400 line-through text-sm">
+    3 900 000 so'm
+  </p>
+  <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+    380 000 so'm x 12 oy
+  </span>
+
+  <div class="mt-auto pt-4 flex gap-2">
+    <button class="border border-gray-400 rounded-lg px-3">🛒</button>
+
+    <button
+      class="border border-red-500 text-red-500 rounded-lg px-4 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+    >
+      Muddatli to'lov
+    </button>
+  </div>
+
+</div>
+
+
+<div class="bg-white rounded-2xl p-4 relative  flex-col w-[280px] h-[450px]  ">
+  <span class="absolute top-3 left-3 bg-red-600 text-white text-xs px-2 py-1 rounded-md z-20">
+    -17%
+  </span>
+  <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+<button
+  class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+>
+  ♡
+</button>
+  <div class="relative group mt-4">
+
+    <img
+      src="https://olcha.uz/image/220x220/products/2019-10-03/apple-iphone-11-pro-64gb-grey-10352-0.jpeg"
+      class="mx-auto h-52 object-contain relative z-10"
+    />
+    <div
+      class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+    ></div>
+
+  </div>
+  <p class="mt-3 text-sm">
+ Apple iPhone 11 Pro 64GB, Grey
+  </p>
+  <p class="text-red-600 font-bold text-lg mt-1">
+  11 875 000 so'm
+  </p>
+  <p class="text-gray-400 line-through text-sm">
+10 875 000 so'm
+  </p>
+  <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+    1 274 000 so'm x 12 oy
+  </span>
+
+  <div class="mt-auto pt-4 flex gap-2">
+    <button class="border border-gray-400 rounded-lg px-3">🛒</button>
+
+    <button
+      class="border border-red-500 text-red-500 rounded-lg px-4 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+    >
+      Muddatli to'lov
+    </button>
+  </div>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+  <section>
+    <div class=" flex gap-[18px] w-[1300px] m-auto mt-[50px] flex-wrap">
+  <!-- 1-karta -->
+      <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[410px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-29/v7EZI19OSbVEPuFg3F3xS5iRIjNAjnYsATd8HmHQKrMXvIU4RpwlKiISLVd8.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Xiaomi Redmi Note 14 Pro
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  3  296  084 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  387  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+
+
+  <!-- 2-karta -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[410px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/266x355/products/cdn_1/supplier/stores/1/2024-11-28/PK439EIN2oVAvX6ezVPJYOJF8X5v1kzGlRvGhIRy7Nwht9h7qbyRFx89dDVn.png"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Apple iPhone 15 Pro Max
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  16  295  000 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  1  909  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+
+  <!-- 3-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[410px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-29/OY5ohuZDkmuAxX40VGTlmr5cDP5HAR64EKCzNmOtXJqdA6rv9N7QkDmCghj9.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Redmi Note 14
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  2  232  000 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  262  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+
+  <!-- 4-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[410px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-29/L7O3ewA0ayVVjHl0ZtukkDGBDpr2a0DiG9hb62v4QqfUBiEDWRDvBTQ6Foww.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Samsung Galaxy S25 Ultra
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  14  500  000 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  1  699  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+
+  <!-- 5-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[410px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-29/97ckzjNsRYY2xIFDrv7C6SYqD84nq4iXBjwlg2ILGVVgjiOYkCcu0zuc793S.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Samsung Galaxy A55
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  4  553  800 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  534  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+
+  <!-- 6-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[410px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-04-23/ABacr2NI4l5hkxlswKgANn8aBCZ0oU1cvb8eYW4AX5GS7AxrmJP4NbSVYAyi.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Apple iPhone 16 Pro Max
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  17  800  000 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  2  085  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+
+  <!-- 7-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[410px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-29/aC7oCEK8puWMKfaKeSLXA1lYrhL4YzMZlielrLpFr7CEjHvtsg5GLto7Q4CS.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Samsung Galaxy A16
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  2  250  000 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  264  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+
+  <!-- 8-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[410px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-29/pmb1oRujJ6jborxYlx6LMVTAey54qGYSQWrae3oUN9BKYccclwfX5MZkGkjj.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Samsung Galaxy A06
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  1  704  800 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  200  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+
+  <!-- 9-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[410px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/266x355/products/cdn_1/supplier/stores/1/2024-10-29/igxSauEdydM2GgnumKjD6WjPFpzBNROgGM1KPuR7KZLaNYhrAeskeMehymWL.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Apple iPhone 15 Pro
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  16  013  800 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  1  876  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+
+  <!-- 10-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[410px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-30/H2mcBZnQ6IIvA8k1ms5lzpN849kI8s1Kbn0nhS9fLqOjgSq1K4quLCK0wq3C.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Samsung Galaxy S24
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  9  089  537 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  1  065  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+    </div>
+
+    <!-- 1-rasm -->
+      <div class="m-auto w-[1300px] rounded-[20px] transition-all duration-500 ease-out hover:scale-105 mt-[50px] ">
+        <img class="rounded-[20px]" src="https://olcha.uz/image/1440x302/homePage/cdn_1/2025-07-16/gu4WZXEEPsZ0Sod7vQQpOxBuHq7aqtZsILuWolJOvlagDF8EJ1JtnHSWTfW6.jpg" alt="">
+      </div>
+  
+
+
+      <!-- pastki kard lar -->
+      <div class="flex gap-[18px] w-[1300px] m-auto mt-[50px] flex-wrap">
+        
+  <!-- 1-kard -->
+        <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/67MUFURwbTj1C0y3fbtYD0RZbGlwRXzmM3pOs6SpUNMKsFhcyOqev1xNJNTG.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Намлатгич Xiaomi Mi Smart Sterilization Humidifier 
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  1  511  960 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  178  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+
+
+  <!-- 2-kard -->
+      <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-10/2fTEtfD4m0ytLgCy0mCxlNdZlwvtGp1bW9fdxQjTCpxOgEAiJ6LRwQOMc0nh.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Кондиционер Artel Everest ARTSID3AW09BE Inv (09)
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  4  625  000 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  542  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+
+  <!-- 3-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/2022-04-18/konditsioner-artel-everest-12-inverter-48040-0.jpeg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Кондиционер Artel Everest 12 Inverter ARTSID3AW12BE
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  4  892  000 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  573  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+
+  <!-- 4-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-06-26/ZDUN7ksZqx7XiVUcTvQQqXRkcoOSSUCDhlv32KRSYKJZRSAOHBnNV8jiNiVX.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Кондиционер Rulls Sirius 12 Inverter
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  3  578  000 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  420  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+
+  <!-- 5-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-06-26/ymSgWtKjEvU7ZnXCehuumAWmH6rOJeXsnVEfVOWfGfzzOCKlo3GijOs8X2mT.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Кондиционер Ziffler Vigo 12 Inverter
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  4  064  000 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  476  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+      </div>
+
+
+  <!-- 2-rasm -->
+      <div class="m-auto w-[1300px] rounded-[20px] transition-all duration-500 ease-out hover:scale-105 mt-[50px] ">
+        <img class="rounded-[20px]" src="https://olcha.uz/image/1440x302/homePage/cdn_1/2025-07-30/LEA5P7fPJMsLpf4C9TKW1K5t0qC42Rul1EG1fFAbGTvrwE1vbNWak2ywHOeA.jpg" alt="">
+      </div>
+
+
+  <!-- past-2 kard -->
+  <!-- 1-kard -->
+      <div class="flex gap-[18px] w-[1300px] m-auto mt-[50px] flex-wrap">
+<!-- 1kard -->
+        <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-05-21/qlgoJJMXJ00tG2Q80AT4iQ3AX1jNKTb55SngaDCZ8vxJbvCyEJk8YCxat2xo.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Уй ҳайвонларини озиқлантирувчи Xiaomi Smart Pet Food Feeder
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  1  170  833 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  138  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+      
+
+
+    <!-- 2-kard -->
+        
+
+        <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-05-21/JY1UCJRKcHEzRQq7LkX3BvsM5kNRQso83MlzHI7PUTthI8cgU1Fq4VKlOah2.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Уй ҳайвонларини озиқлантирувчи Xiaomi Smart Pet Food Feeder
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  1  237  500 сўм
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  145  000 сўм x 12 ой
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+      </div>
+    
+  </div>
+
+  <!-- 3-rasm -->
+    <div class="m-auto w-[1300px] rounded-[20px] transition-all duration-500 ease-out hover:scale-105 mt-[50px] ">
+        <img class="rounded-[20px]" src="https://olcha.uz/image/1440x302/homePage/cdn_1/2025-07-16/lxBGken4j14iTEsqGjvmwobnIQDy1JMz1RQK5H3yqsGkBFpatl5J5QgPdarc.jpg" alt="">
+      </div>
+
+
+
+
+
+  <!-- radar kartala -->
+      <div class="flex gap-[18px] w-[1300px] m-auto mt-[50px] flex-wrap">
+  <!-- 1-rasm -->
+            <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-07/jdQQlLwyBqRwbfHoKtBSGjkM0CvG5roLC3RGBCHlo2zjCH7mzb82ODbB3He3.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Радар-детектор Neoline X-COP 7700s Black
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  1  680  000 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  197  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+
+  </div>
+
+
+  <!-- 2-kard -->
+      <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-07/RdJxc6HJoXodAUp98xd1u2QXUxEuEZgRlijMpjej9CIiY5j4rSwQMGHZO8Mx.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Радар детектор Neoline X-COP 7800s WiFI Black
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  1  920  000 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  225  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+  <!-- 3-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-07/BNZKWUc7H81qHbWjaoQqForyXrKLI8L18FWOHEbhW4YQuquOIrcanzhyhLVo.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Радар-детектор Neoline X-COP 8800S Wi-Fi Black
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  2  280  000 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  268  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+  <!-- 4-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-07/WpQah1iCO6puwPxVAT0PVM6t1YyQmapW1YaEl0aCy4TI5Pb0TTEhrciMJluL.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Видеорегистратор с радар-детектором Neoline 
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  2  820  000 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  331  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+  <!-- 5-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-07/6BbzlC3vRAlX25Z10j3IK9R1egNtG61Um3xO5m4snkM3L3XF5jYPyKuuuyqf.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Радар детектор Inspector Star Air
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  2  535  000 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+      297  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+  <!-- 6-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-07/VVchpHMms7wk82m6sn9Rm24MHKtF930CW9Zk1HQvIEwHU6Fp6yqjdVlSSACF.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Радар-детектор Inspector Split Air с LNA усилителем
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  2  802  800 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+    329  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+  <!-- 7-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-07/PZVlUORpAsYIS0nYE8flS9JmMbqJLV0fscTXsnANIImkmJZDDFZKC6TxGvO9.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Видеорегистратор с радар-детектором Inspector Marlin S Pro
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  2  519  000 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+    295  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+  <!-- 8-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-07/nI4JjB74J3Pfydk4fFfY40AQAksrrxBYx5U0fjWH6LPf6Ea9NXHenRzJY8kj.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Видеорегистратор с радар-детектором Inspector Mike S
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  3  200  689 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  375  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+  <!-- 9-dars -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-07/Fkl4isDetRXYOGEz4k10lNnneUXRQKSdPGw2Asafe2ydLno5cy8xrbt0W2q2.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Радар детектор Inspector Scout LNA усилителем
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  1  511  000 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  177  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+  <!-- 10-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-07/1aP6S6rQt1UStZTJXpXzZ0Ydsf3HZte6C3P1MYLzcRGC5WRNPuZ8vmt45gwh.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Radar detektor SilverStone F1 Doppler Pro Wi-Fi
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  2  694  999 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  316  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+      </div>
+
+  <!-- 4-rasm -->
+      <div class="m-auto w-[1300px] rounded-[20px] transition-all duration-500 ease-out hover:scale-105 mt-[50px] ">
+        <img class="rounded-[20px]" src="https://olcha.uz/image/1440x302/homePage/cdn_1/2025-07-16/rNO2PjAlBe014UcE8TjOCPnvglnKhXZLeu4pC1hpl8qNTAO5xVNaaCm9Qq4n.jpg" alt="">
+      </div>
+
+
+
+
+
+      <!-- sport katr -->
+
+      <div class="flex gap-[18px] w-[1300px] m-auto mt-[50px] flex-wrap">
+        <!-- 1-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-01/MXfgxMAeiy8TwFebmZLt1jTOtjcbjSLd1zEMzpNEO0Ac4ECx9JN0QhPPHCc9.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+
+    </div>
+    <p class="mt-3 text-sm">
+  Elliptik trenajyori Powergym E131
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  3  900  000 so'm
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  457  000 so'm x 12 oy
+    </span>
+
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+
+  <!-- 2-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-01/THZIBkgHvYWb9gBVyd2LmvfRleLGUcAWLceQrD0tlNSTsHA7xwv3IdO95s6W.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+
+    </div>
+    <p class="mt-3 text-sm">
+  Yugurish yo‘lagi PowerGym PG-575 (15 DYuM)
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  13  200  000 so'm
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  1  546  000 so'm x 12 oy
+    </span>
+
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+  <!-- 3-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+
+      <img
+        src="https://olcha.uz/image/266x355/products//supplier/stores/26447/pg17%2Fimage-photoroom.png"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+
+    </div>
+    <p class="mt-3 text-sm">
+  Smart halqa A663
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  510  000 so'm
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  60  000 so'm x 12 oy
+    </span>
+
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+  <!-- 4-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-02-06/JlIPCli8QjKMlQSjvftfMgVzUtDaJ0recGoVlUOk0h8xugg97I3BCTi2wdTa.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+
+    </div>
+    <p class="mt-3 text-sm">
+  Eshkak eshish mashinasi PowerGym 1H
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  4  800  000 so'm
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  563  000 so'm x 12 oy
+    </span>
+
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+
+  <!-- 5-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2024-03-23/22FAnnPW2uWcXshNVuHT3nRMljPuiEvNCm1AWriRtPtXp5qXnB39Q2hWdnON.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+
+    </div>
+    <p class="mt-3 text-sm">
+  Universal quvvat dastgohi «DDS-1104»
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  1  600  000 so'm
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  188  000 so'm x 12 oy
+    </span>
+
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+
+
+  <!-- 7-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+
+      <img
+        src="https://olcha.uz/image/220x220/products/MyY62VUB24AaxujcxrV5LacygN2Wuc47bZ9x560SSRc28SGivr5jE46Z8bcp.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+
+    </div>
+    <p class="mt-3 text-sm">
+  Sozlanishi mumkin bo‘lgan gantel Feierdun
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  770  000 so'm
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  91  000 so'm x 12 oy
+    </span>
+
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+
+
+
+  <!-- 8-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+
+      <img
+        src="https://olcha.uz/image/220x220/products/bmUBEBTXtEazeIS1Xe10Zrt6Mqk2JL1Oju5d0cgEYEy8exP581nefSd3AS7o.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+
+    </div>
+    <p class="mt-3 text-sm">
+      Yugurish yo‘lagi PowerGym PG-250MI
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  4  700  000 so'm
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  551  000 so'm x 12 oy
+    </span>
+
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+  </div>
+
+
+
+
+  <!-- kampyutor rasm joy -->
+  <div class="w-[1300px] flex flex-wrap mt-[50px] gap-[15px] m-auto">
+    <div class="rounded-[20px] transition-all duration-500 ease-out hover:scale-105  ">
+      <img class="w-[780px]  h-[800px] rounded-[20px]" src="https://olcha.uz/image/original/homePage/cdn_1/2024-06-21/yotr1FzMpoaa6nQ4DPpcXboD8v063uViSWkEgVw5Hmvgd2tFfAhGOHGwlvSj.jpg" alt="">
+
+    </div>
+    <!-- 1-kard -->
+    <div class="flex gap-[20px]  flex-wrap">
+
+
+      <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[370px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+
+      <img
+        src="https://olcha.uz/image/220x220/products/fJUCbjhIo15C5srsC1cWoTcWqPcpSCjtHodfP6MSA7NT8DDE24EsJZRo6Naf.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+
+    </div>
+    <p class="mt-3 text-sm">
+  Noutbuk MSI Raider GE77HX 12UHS-082US i9-12900HX  
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  67  080  874 so'm
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  7  856  000 so'm x 12 oy
+    </span>
+
+
+    </div>
+  </div>
+
+
+
+
+
+  <!-- 2-kard -->
+  <div class="flex gap-[18px]   flex-wrap">
+    <div class="bg-white rounded-2xl p-4 relative  flex-col w-[245px] h-[370px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+  <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+  class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition">
+  ♡
+  </button>
+  <div class="relative group mt-4">
+    <img
+      src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2024-06-07/tqGChmLwX0hSVWVgVE9w74jCJgOuFRwgDQ0FXQLMA1mWoJhRi1zG9iOlaKtG.JPG"
+      class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+    />
+    <div
+      class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+    ></div>
+  </div>
+  <p class="mt-3 text-sm">
+  Naushniki Sony WH-CH720N Black
+  </p>
+  <p class="text-red-600 font-bold text-lg mt-1">
+  1  477  043 so'm
+  </p>
+  <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  174  000 so'm x 12 oy
+  </span>
+  </div>
+  </div>
+
+
+
+
+  <!-- 3-kard -->
+  <div class="absolute right-[370px] top-[6930px] ">
+    <div class="bg-white rounded-2xl p-4  w-[245px] h-[370px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+  <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+  class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition">
+  ♡
+  </button>
+  <div class="relative group mt-4">
+    <img
+      src="https://olcha.uz/image/220x220/products/VyPgqUqD96sheF0OHYCf3rk14n9rMUyBrMaG9zFreCRAepW4k78ktVxIbd8f.jpg"
+      class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+    />
+    <div
+      class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+    ></div>
+  </div>
+  <p class="mt-3 text-sm">
+  Besprovodnie naushniki Samsung Galaxy Buds 2 Pro
+  </p>
+  <p class="text-red-600 font-bold text-lg mt-1">
+  1  500  000 so'm
+  </p>
+  <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  176  000 so'm x 12 oy
+  </span>
+  </div>
+  </div>
+
+
+  </div>
+
+
+
+  <!-- video -->
+  <div class="bg-slate-200 w-[1300px] h-[890px] m-auto mt-[50px]">
+    <div class="w-[1200px] mx-auto pt-[30px]">
+      <div class="flex items-center justify-between mb-6">
+    <h2 class="text-4xl font-semibold">Технологии Apple</h2>
+    <a href="#" class="text-red-500 text-sm hover:underline">
+      Посмотреть все →
+    </a>
+  </div>
+    </div>
+
+    <!-- 1-rasm -->
+    <div class="pl-[30px]">
+      <div class="bg-white rounded-2xl p-4 relative  flex-col w-[300px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+
+      <img
+        src="https://olcha.uz/image/220x220/products/oeOsArYZhSFQeIFhNzxJpcrKS6IIfgYx8UAor7Qk51Y9xjkUY3t8zJdu29ve.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+
+    </div>
+    <p class="mt-3 text-sm">
+  Радар детектор Inspector Scout LNA усилителем
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  1  511  000 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  177  000 сум x 12 мес
+    </span>
+
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+
+      <button
+        class=" w-[200px] border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+  <!-- 2-rasm -->
+  <div class="bg-white rounded-2xl p-4 relative  flex flex-wrap w-[300px] h-[210px] mt-[20px] border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+
+      <img
+        src="https://olcha.uz/image/220x220/products/2022-12-20/smart-chasy-apple-watch-ultra-183720-0.jpeg"
+        class="mx-auto w-[100px] h-50 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+
+    </div>
+    <p class="mt-3 text-sm w-[160px] ">
+  Радар детектор Inspector Scout LNA усилителем
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1 absolute top-[100px] right-[50px]">
+  1  511  000 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit absolute top-[140px] right-[40px]">
+  177  000 сум x 12 мес
+    </span>
+  </div>
+
+    </div>
+    <!-- v-2 -->
+    <div class="relative bottom-[670px] left-[350px] flex gap-[20px]">
+  <iframe width="450" height="315" src="https://www.youtube.com/embed/CLiCiWCJiv0?si=avdBJKomASE9zr-b" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+  <!-- 3-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex flex-wrap w-[450px] h-[315px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+
+
+
+      <img
+        src="https://olcha.uz/image/220x220/products/supplier/stores/1/2023-05-20/N6u7M5ch87s5PkARnrTiwVeEo87y5hoxmsuCIBhlP2yAJr7QQ1Huse3gPffx.jpg"
+        class="mx-auto w-[2 00px] h-50 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+
+
+
+    </div>
+    <p class="mt-10 text-sm w-[200px] ">
+  Magic Keyboard Russian 12.9-inch 2021 Белый
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1 absolute top-[100px] right-[100px]">
+  7  392  841 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit absolute top-[140px] right-[90px]">
+  866  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2 ml-[180px]">
+    <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+    <button
+      class="w-[180px] border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+    >
+      Muddatli to'lov
+    </button>
+
+  </div>
+
+  </div>
+    </div>
+
+    <!-- kardlar -->
+  <div class="relative flex bottom-[650px] left-[350px] gap-[15px]">
+
+    <!-- 1-kard -->
+    <div class="bg-white rounded-2xl p-4 relative  flex-col w-[220px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/2021-10-28/besprovodnye-naushniki-apple-airpods-3-26384-0.jpeg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Беспроводные наушники Apple Airpods 3
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  1  918  955 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  225  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+
+
+  <!-- 2nd kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[220px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/2022-06-14/besprovodnye-naushniki-apple-airpods-max-white-58621-0.jpeg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Беспроводные наушники Apple AirPods Max 
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  7  313  798 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  857  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+
+
+  <!-- 3-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[220px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2024-05-24/PICza77c6oC9pwoP6duGBCRYUtZIAYbfSOyPStAJE82gGRCIzkOpevYlTjOB.jpg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Умная колонка Apple HomePod mini White
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  2  229  360 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  262  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+
+
+
+  <!-- 4-kard -->
+  <div class="bg-white rounded-2xl p-4 relative  flex-col w-[220px] h-[440px]  border-black border-[3px] transition-all duration-500 ease-out hover:scale-105">
+    <span class="absolute top-3 right-3 text-gray-400 text-xl z-20 cursor-pointer"></span>
+  <button
+    class="heart absolute top-3 right-3 text-gray-400 text-xl z-20 transition"
+  >
+    ♡
+  </button>
+    <div class="relative group mt-4">
+
+      <img
+        src="https://olcha.uz/image/220x220/products/2022-11-14/apple-watch-series-8-45mm-silver-168582-0.jpeg"
+        class="mx-auto h-52 object-contain relative z-10 transition-all duration-500 ease-out hover:scale-105"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl"
+      ></div>
+
+    </div>
+    <p class="mt-3 text-sm">
+  Apple Watch Series 8 45mm Silver
+    </p>
+    <p class="text-red-600 font-bold text-lg mt-1">
+  5  675  000 сум
+    </p>
+  
+    <span class="inline-block bg-yellow-400 text-xs px-3 py-1 rounded-full mt-2 w-fit">
+  665  000 сум x 12 мес
+    </span>
+
+    <div class="mt-auto pt-4 flex gap-2">
+      <button class="border border-black  rounded-lg px-4 py-2 text-sm hover:bg-black hover:text-white transition">🛒</button>
+
+      <button
+        class="border border-red-500 text-red-500 rounded-lg px-6 py-2 text-sm hover:bg-red-500 hover:text-white transition"
+      >
+        Muddatli to'lov
+      </button>
+    </div>
+  </div>
+
+  </div>
+
+    </div>
+  </section>
+
+
+
+    <section class="max-w-7xl mx-auto px-4">
+      <!-- Title -->
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="text-2xl font-semibold">Бренды</h2>
+        <a href="#" class="text-red-500 text-sm hover:underline">
+          Посмотреть все →
+        </a>
+      </div>
+
+      <!-- Brands grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- CARD -->
+        <div class="p-2 bg-white rounded-xl shadow-md flex flex-col gap-3 relative transition-transform duration-300 ease-out hover:scale-[1.05]">
+          <!-- header -->
+          <div class="flex items-center justify-between mb-5">
+            <img class="w-8" src="https://www.svgrepo.com/show/511330/apple-173.svg" alt="Apple">
+            <a href="#" class="text-red-500 text-xs font-medium hover:underline">
+              ВСЕ ТОВАРЫ →
+            </a>
+          </div>
+
+          <!-- products -->
+          <div class="grid grid-cols-3 gap-4 text-center">
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/HNa7cUNc3ZmusOifaui3ILWGymcH1dQiFqkaKJzagTlqcOUgCs6Q3yr3pwis.png">
+              <p class="text-xs text-gray-600">Акустика</p>
+            </div>
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/VHfLdXIi8WVvhYGxrhdQUVpA2N11hgJEcA4C8uf4sSk4EejpDg1Qhx2lslTF.png">
+              <p class="text-xs text-gray-600">Медиаплееры</p>
+            </div>
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/4rZuiDyns6OagIpAvvAsKvSSO2ljbZOcch1r1yhs5CW9uDmWgKdXg5NoaqSX.png">
+              <p class="text-xs text-gray-600">Очки VR</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SAMSUNG -->
+        <div class="p-2 bg-white rounded-xl shadow-md flex flex-col gap-3 relative transition-transform duration-300 ease-out hover:scale-[1.05]">
+          <div class="flex items-center justify-between mb-5">
+            <img class="h-6" src="https://olcha.uz/uploads/images/manufacturer/KK/KK/Ko/1667553735.png">
+            <a class="text-red-500 text-xs font-medium hover:underline">ВСЕ ТОВАРЫ →</a>
+          </div>
+          <div class="grid grid-cols-3 gap-4 text-center">
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/FIsAVytQy3Up6SRiF65N82VE6xgDZJTQj4kgxx60ad9MSnnEEhVKa1KykdkY.png">
+              <p class="text-xs text-gray-600">Телевизоры</p>
+            </div>
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/Zzb97hGmwgC8EpGI3uVEwgdtvf4k9Wx404mtejcvF2qvbTSIA6HMben2CDJL.png">
+              <p class="text-xs text-gray-600">Мониторы</p>
+            </div>
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/b9ndmxu7R1o0rNIfa66oTO5C8yGLz0rqSKPVIgsNOXf11pmxhJkp7zTOCZet.png">
+              <p class="text-xs text-gray-600">SSD</p>
+            </div>
+          </div>
+        </div>
+
+
+        
+
+        <!-- SONY -->
+        <div class="p-2 bg-white rounded-xl shadow-md flex flex-col gap-3 relative transition-transform duration-300 ease-out hover:scale-[1.05]">
+          <div class="flex items-center justify-between mb-5">
+            <img class="h-6" src="https://olcha.uz/uploads/images/manufacturer/KK/KK/Kd/1646038705.jpg">
+            <a class="text-red-500 text-xs font-medium hover:underline">ВСЕ ТОВАРЫ →</a>
+          </div>
+          <div class="grid grid-cols-3 gap-4 text-center">
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/FIsAVytQy3Up6SRiF65N82VE6xgDZJTQj4kgxx60ad9MSnnEEhVKa1KykdkY.png">
+              <p class="text-xs text-gray-600">Телевизоры</p>
+            </div>
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/SCaz0uerg7WUKCf6e1ezZ67Tw7OzYMliaAs8QTbPjn9E0R2mmyWyEIC1ErhQ.png">
+              <p class="text-xs text-gray-600">Музыка</p>
+            </div>
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/HNa7cUNc3ZmusOifaui3ILWGymcH1dQiFqkaKJzagTlqcOUgCs6Q3yr3pwis.png">
+              <p class="text-xs text-gray-600">Акустика</p>
+            </div>
+          </div>
+        </div>
+
+
+
+
+
+
+
+        <!-- SONY -->
+        <div class="p-2 bg-white rounded-xl shadow-md flex flex-col gap-3 relative transition-transform duration-300 ease-out hover:scale-[1.05]">
+          <div class="flex items-center justify-between mb-5">
+            <img class="h-6" src="https://olcha.uz/uploads/images/manufacturer/KK/KK/Ka/1664348028.png">
+            <a class="text-red-500 text-xs font-medium hover:underline">ВСЕ ТОВАРЫ →</a>
+          </div>
+          <div class="grid grid-cols-3 gap-4 text-center">
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/VZnCHXlHhCMJNL8KChM7IuLCg2tLaa5g1TkEvHFxjSRz3npBWIP3qi6vjtxl.png">
+              <p class="text-xs text-gray-600">Парфюмерия для женщин</p>
+            </div>
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/IGFNO9wFic9eoNI6OOV2lxWe7cQ4njGQxfrzpRfaoP3XJoPtKGKQ9UObVsIB.png">
+              <p class="text-xs text-gray-600">Парфюмерия для мужчин</p>
+            </div>
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/Kvm31gfqeBO4hF3lKs6osqKTir32S4myM6xY986G9ruwptEedash0T8V2wMO.png">
+              <p class="text-xs text-gray-600">Наборы парфюмерии</p>
+            </div>
+          </div>
+        </div>
+
+
+
+        <!-- SONY -->
+        <div class="p-2 bg-white rounded-xl shadow-md flex flex-col gap-3 relative transition-transform duration-300 ease-out hover:scale-[1.05]">
+          <div class="flex items-center justify-between mb-5">
+            <img class="h-6" src="https://olcha.uz/uploads/images/manufacturer/KK/KK/Kp/1646038892.jpg">
+            <a class="text-red-500 text-xs font-medium hover:underline">ВСЕ ТОВАРЫ →</a>
+          </div>
+          <div class="grid grid-cols-3 gap-4 text-center">
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/FIsAVytQy3Up6SRiF65N82VE6xgDZJTQj4kgxx60ad9MSnnEEhVKa1KykdkY.png">
+              <p class="text-xs text-gray-600">Телевизоры</p>
+            </div>
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/SCaz0uerg7WUKCf6e1ezZ67Tw7OzYMliaAs8QTbPjn9E0R2mmyWyEIC1ErhQ.png">
+              <p class="text-xs text-gray-600">Музыка</p>
+            </div>
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/HNa7cUNc3ZmusOifaui3ILWGymcH1dQiFqkaKJzagTlqcOUgCs6Q3yr3pwis.png">
+              <p class="text-xs text-gray-600">Акустика</p>
+            </div>
+          </div>
+        </div>
+
+
+        
+
+        <!-- SONY -->
+        <div class="p-2 bg-white rounded-xl shadow-md flex flex-col gap-3 relative transition-transform duration-300 ease-out hover:scale-[1.05]">
+          <div class="flex items-center justify-between mb-5">
+            <img class="h-6" src="https://olcha.uz/uploads/images/manufacturer/KK/KK/KB/1646038994.jpg">
+            <a class="text-red-500 text-xs font-medium hover:underline">ВСЕ ТОВАРЫ →</a>
+          </div>
+          <div class="grid grid-cols-3 gap-4 text-center">
+            <div>
+              <img class="mx-auto w-20 mb-2 "
+                src="https://olcha.uz/image/128x128/category/FIsAVytQy3Up6SRiF65N82VE6xgDZJTQj4kgxx60ad9MSnnEEhVKa1KykdkY.png">
+              <p class="text-xs text-gray-600">Телевизоры</p>
+            </div>
+            <div>
+              <img class="mx-auto w-20 mb-2"
+                src="https://olcha.uz/image/128x128/category/b9ndmxu7R1o0rNIfa66oTO5C8yGLz0rqSKPVIgsNOXf11pmxhJkp7zTOCZet.png">
+              <p class="text-xs text-gray-600">Мониторы</p>
+            </div>
+            <div><img loading="lazy" width="128" height="128" src="https://olcha.uz/image/128x128/category/"
+                alt="Стиральные машины" title="Стиральные машины">
+              <p class="text-xs text-gray-600">Стиральные машины</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+
+      <section class="max-w-7xl mx-auto px-4 py-10">
+
+  <div class="flex items-center justify-between mb-6">
+  <h2 class="text-2xl font-bold">Новости</h2>
+  <a href="#" class="text-red-500 text-sm">Посмотреть все →</a>
+  </div>
+
+
+  <!-- Cards -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+  <div class="    p-2 bg-white rounded-xl shadow-md flex flex-col gap-3 relative transition-transform duration-300 ease-out hover:scale-[1.05]">
+  <img class="w-full h-40 object-cover" src="https://olcha.uz/uploads/312x184/blogs/images/geDqpXRucjyEbv7KGZuKa83bKUrrQQFBoDrimn3T.png" alt="ReTimer 3 - Endi hech kim uyqusizlikdan aziyat chekmaydi!">
+  <div class="p-4">
+  <!-- <p class="text-xs text-gray-400">02.10.2022</p> -->
+  <div class="news-block__info"><div class="news-block__info-date">10.09.2024 14:25:33</div><div class="news-block__info-views"></div></div>
+  <div class="news-block__title text-slate-950">ReTimer 3 - Endi hech kim uyqusizlikdan aziyat chekmaydi!</div>
+  <div class="news-block__description">ReTimer&nbsp;3 ko‘zoynaklari: uyqusizlikni yengishda innovatsion yechim!Zamonaviy texnologiyalar hayotimizga juda ko‘p qulayliklar olib keldi va ularning biri — uyquni yaxshilash uchun yaratilga</div>
+  </div>
+
+  </div>
+
+
+  <div class=" p-2 bg-white rounded-xl shadow-md flex flex-col gap-3 relative transition-transform duration-300 ease-out hover:scale-[1.05]">
+  <img src="  https://olcha.uz/uploads/312x184/blogs/images/auCBXkAqFMWHDdJqHKUC7zjyrFEbwvyASrwCemUf.png  " class="w-full h-40 object-cover" />
+  <div class="p-4">
+  <div class="news-block__info-date">29.08.2024 16:47:21</div>
+  <div class="news-block__title">2024 yilda noutbukni qanday tanlash mumkin</div>
+  <div class="news-block__description">Noutbuk tanlash bugungi kunda juda murakkab jarayon bo‘lib, ko‘plab omillarni ye’tiborga olishni talab qiladi.Bozorda turli xildagi noutbuklar mavjud bo‘lib, ularning har biri o‘ziga xos xususiyatlarg</div>
+  </div>
+  </div>
+
+
+  <div class=" p-2 bg-white rounded-xl shadow-md flex flex-col gap-3 relative transition-transform duration-300 ease-out hover:scale-[1.05]">
+  <img src="  https://olcha.uz/uploads/312x184/blogs/images/9XUOi2mw52nWGwQ7ZRnWROruSxPjkKFT6Nu6jo5B.png" class="w-full h-40 object-cover" />
+  <div class="p-4">
+  <div class="news-block__info-date">21.08.2024 14:06:09</div>
+  <div class="news-block__title">Parij 2024: O‘zbekiston sportchilari oltin medallarga erishishdi</div>
+  <div class="news-block__description">Parij 2024: O‘zbekiston sportchilari oltin medallarga erishishdiParij 2024 Olimpiya o‘yinlari O‘zbekiston sportchilari uchun haqiqiy triumfga aylandi. Ular o‘zining jasorat va qat’iyatliligi bilan dun</div>
+  </div>
+  </div>
+
+
+  <div class=" p-2 bg-white rounded-xl shadow-md flex flex-col gap-3 relative transition-transform duration-300 ease-out hover:scale-[1.05]">
+  <img src="https://olcha.uz/uploads/312x184/blogs/images/eEhDbNLH39LxBILyIEvmaDOTgrgHJWSoJMorpwkC.gif" class="w-full h-40 object-cover" />
+  <div class="p-4">
+  <div class="news-block__info-date">20.08.2024 11:49:02</div>
+  <div class="news-block__title">iPhone 16 taqdimotini kutayotganlar soni ko‘pchilikni tashkil qilmoqda!</div>
+  <div class="news-block__description">Apple har yili o‘zining yangi smartfon modellarini taqdim etadi. Xo‘sh, u 2024 yilda insonlarni qanchalar hayratlantira oladi? Ommabop texnologik nashrlar va internetdagi ma’lumotlar asosida shularni </div>
+  </div>
+  </div>
+  </div>
+
+
+
+
+  <!-- Text block -->
+  <div class="mt-12 space-y-6">
+  <h3 class="text-xl font-bold">Маркетплейс – Olcha удобный гипермаркет для покупок</h3>
+  <p class="text-gray-600">Комфортную жизнь любого человека и удобный быт невозможно представить без современной техники. Рабочие и личные вопросы - в <strong class="text-blue-800 text-sm hover:underline"><a href="https://olcha.uz/ru/category/telefony-gadzhety-aksessuary/telefony">смартфоне</a></strong>, любимые фильмы и сериалы – телевизор, уборка – пылесос, готовка – плита, духовка и множество более мелких, но не менее полезных девайсов. Кроме того, технологии развиваются, а поэтому электроника требует регулярного обновления, хочется испытать новые модели или попросту не хватает мощности имеющихся девайсов. В связи с этим полезно иметь надежное место для покупки бытовой техники. Если Вы пока такового для себя не нашли, мы приглашаем на несколько минут задержаться на нашем сайте. Уверяем, Вы убедитесь, что не зря потратили свое время.</p>
+
+
+
+  <h3 class="text-xl font-bold">Где покупать технику в Узбекистане?</h3>
+  <p class="text-gray-600">
+
+  Точек для приобретения электроники в стране немало, но важно, чтобы клиенту подходил ассортимент, цена, общие условия совершения заказа. Что предлагаем мы:
+
+
+  </p>
+
+
+  <a href="#" class="text-red-500 text-sm hover:underline">Barchasini ko'rsatish</a>
+  </div>
+  </section>
+
+
+
+
+
+
+    <section class="bg-gray-200 w-[1300px] m-auto">
+        <div class="max-w-7xl mx-auto p-3 ">
+          <div class="flex justify-center items-center gap-30">
+            <div class="flex flex-col gap-4">
+              <h1 class="font-bold tet-[20px]">Наше мобильное приложение доступно <br> в AppGallery, App store и Google
+                play</h1>
+              <div class="flex flex-wrap gap-2 w-[320px]">
+                <a class="" href="https://apps.apple.com/uz/app/olcha/id1551492785"><img
+                    class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                    src="https://olcha.uz/_nuxt/appstore.BZyLL41o.svg" alt=""></a>
+                <a class="" href="https://play.google.com/store/apps/developer?id=Olcha+LLC"><img
+                    class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                    src="https://olcha.uz/_nuxt/googleplay.CcPmyygm.svg" alt=""></a>
+                <a class="" href="https://appgallery.huawei.com/app/C105125705"><img
+                    class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                    src="https://olcha.uz/_nuxt/app-gallery.5qhZx5qb.svg" alt=""></a>
+              </div>
+            </div>
+            <a href=""><img src="https://olcha.uz/_nuxt/footer-img.CkueetuY.webp" alt=""></a>
+          </div>
+
+        </div>
+      </section>
+
+
+  <section class="bg-gray-200 pt-10 w-[1300px] m-auto">
+        <div class="max-w-7xl mx-auto p-3 flex flex-col gap-4">
+          <div class="flex justify-between">
+            <div class="flex flex-col justify-between gap-4">
+              <div class="flex justify-center gap-6  items-center ">
+                <div class="">
+                  <h2 class="text-3xl font-bold text-red-600">olcha</h2>
+                  <div>
+                    <p class="text-sm text-gray-500">Телефон поддержки</p>
+                    <p class="font-semibold text-lg">+998 (71) 202 202 1</p>
+                  </div>
+                  <div class="text-sm text-gray-600 space-y-2">
+                    <p>📍 Козитарнов, Ташкент</p>
+                    <p>✉️ info@olcha.uz</p>
+                  </div>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-red-600 mb-4">Информация</h3>
+                  <ul class="space-y-2 text-sm text-gray-700">
+                    <li>О компании</li>
+                    <li>Вакансии</li>
+                    <li>Публичная оферта</li>
+                    <li>Возврат и обмен товаров</li>
+                    <li>Условия рассрочки</li>
+                  </ul>
+                </div>
+                <div>
+                  <ul class="space-y-2 text-sm text-gray-700 mt-8 md:mt-0">
+                    <li>Eco-friendly</li>
+                    <li>Политика обработки персональных данных</li>
+                    <li>Оплата и Доставка Товара</li>
+                    <li>Бонусы и акции</li>
+                    <li>Оферта для продавцов товаров на Olcha.uz</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-4">
+              <div class="flex flex-wrap gap-2 w-[500px] ">
+                <a class="" href="https://apps.apple.com/uz/app/olcha/id1551492785"><img
+                    class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                    src="https://olcha.uz/_nuxt/uzumbank.BHyRM-1y.svg" alt=""></a>
+                <a class="" href="https://play.google.com/store/apps/developer?id=Olcha+LLC"><img
+                    class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                    src="data:image/svg+xml,%3csvg%20data-v-15cbe975=''%20xmlns='http://www.w3.org/2000/svg'%20width='130'%20height='46'%20fill='%231F3E79'%20class=''%3e%3cpath%20data-v-15cbe975=''%20d='M54.318%2034.482V11.95h9.58c1.485%200%202.843.344%204.073%201.03a7.87%207.87%200%20012.992%202.865c.742%201.202%201.114%202.597%201.114%204.185%200%201.587-.372%203.004-1.114%204.248a7.939%207.939%200%2001-2.96%202.865c-1.23.687-2.6%201.03-4.105%201.03h-4.233v6.309h-5.347zm5.347-10.847h3.628c.636%200%201.21-.14%201.718-.419.51-.279.924-.687%201.242-1.223.318-.536.477-1.18.477-1.931%200-.751-.16-1.395-.477-1.932a3.186%203.186%200%2000-1.273-1.223c-.51-.3-1.072-.45-1.687-.45h-3.628v7.178zm15.039%2010.847V10.985h4.933v23.497h-4.933zm16.725.386c-1.677%200-3.13-.322-4.36-.965-1.21-.666-2.143-1.556-2.801-2.672-.658-1.137-.986-2.393-.986-3.766V17.97h4.932v9.366c0%20.58.138%201.116.414%201.61.276.472.647.858%201.114%201.159.488.278%201.04.418%201.655.418.594%200%201.124-.14%201.59-.418.489-.301.87-.687%201.147-1.16.275-.493.413-1.03.413-1.609V17.97h4.933v9.495c0%201.373-.318%202.629-.955%203.766-.636%201.116-1.56%202.006-2.768%202.672-1.189.643-2.631.965-4.329.965zm11.743-.386v-9.753c0-1.352.307-2.564.923-3.637.636-1.095%201.538-1.953%202.705-2.575%201.167-.623%202.556-.934%204.169-.934.806%200%201.549.097%202.227.29a7.08%207.08%200%20011.846.74%205.47%205.47%200%20011.464%201.095h.064c.424-.43.912-.794%201.464-1.095a7.63%207.63%200%20011.877-.74%208.479%208.479%200%20012.26-.29c1.612%200%203.002.311%204.169.934%201.167.622%202.069%201.48%202.705%202.575.637%201.073.955%202.285.955%203.637v9.753h-4.965V24.89a2.62%202.62%200%2000-.414-1.448%203.027%203.027%200%2000-1.05-1.095%202.814%202.814%200%2000-1.527-.418c-.573%200-1.093.14-1.56.418a3.043%203.043%200%2000-1.05%201.095%202.78%202.78%200%2000-.382%201.448v9.592h-4.933V24.89c0-.537-.138-1.02-.413-1.448a2.966%202.966%200%2000-1.082-1.095%202.82%202.82%200%2000-1.528-.418c-.573%200-1.093.14-1.559.418a3.038%203.038%200%2000-1.051%201.095%202.79%202.79%200%2000-.381%201.448v9.592h-4.933z'%3e%3c/path%3e%3cpath%20data-v-15cbe975=''%20d='M36.857.003H8.62C3.86.003%200%203.907%200%208.722v28.56C0%2042.095%203.86%2046%208.62%2046h28.237c4.76%200%208.62-3.904%208.62-8.719V8.721c0-4.814-3.86-8.718-8.62-8.718z'%20fill='%232792FC'%3e%3c/path%3e%3cmask%20data-v-15cbe975=''%20id='a'%20maskUnits='userSpaceOnUse'%20x='0'%20y='0'%20width='46'%20height='46'%20style='mask-type:%20alpha;'%3e%3cpath%20data-v-15cbe975=''%20d='M36.951%200H8.714C3.954%200%20.094%203.904.094%208.719v28.56c0%204.814%203.86%208.718%208.62%208.718h28.237c4.761%200%208.62-3.904%208.62-8.719V8.718c0-4.814-3.859-8.718-8.62-8.718z'%20fill='%232792FC'%3e%3c/path%3e%3c/mask%3e%3cg%20data-v-15cbe975=''%20mask='url(%23a)'%3e%3cpath%20data-v-15cbe975=''%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M9.046%2022.294C4.93%2030.155%202.274%2039.174.83%2044.873l6.03%201.563c1.394-5.503%203.86-13.785%207.525-20.884%2011.748%206.28%2020.75%204.982%2025.304-.754%204.544-5.725%203.19-15.195-4.988-17.915-5.394-1.795-10.258-.838-14.384%201.792-3.143%202.005-5.805%204.94-8.053%208.221a76.716%2076.716%200%2001-5.244-3.974l-3.93%204.882a82.244%2082.244%200%20005.956%204.491zm8.559-2.136c10.273%205.431%2015.457%202.93%2017.23.697%202.293-2.888%201.284-6.874-2.079-7.993-3.48-1.157-6.425-.58-9.119%201.138-2.143%201.366-4.162%203.488-6.032%206.158z'%20fill='%23E9FFF2'%3e%3c/path%3e%3c/g%3e%3c/svg%3e"
+                    alt=""></a>
+                <a class="" href="https://appgallery.huawei.com/app/C105125705"><img
+                    class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                    src="https://olcha.uz/_nuxt/click.ByhH4ulA.svg" alt=""></a>
+                <a class="" href="https://appgallery.huawei.com/app/C105125705"><img
+                    class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                    src="https://olcha.uz/_nuxt/payme.DLp2GdHd.svg" alt=""></a>
+                <a class="" href="https://appgallery.huawei.com/app/C105125705"><img
+                    class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                    src="https://olcha.uz/_nuxt/humo-bg.B29viszN.svg" alt=""></a>
+                <a class="" href="https://appgallery.huawei.com/app/C105125705"><img
+                    class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                    src="https://olcha.uz/_nuxt/paynet.C8TMfSoa.svg" alt=""></a>
+              </div>
+            </div>
+          </div>
+          <div class="">
+            <div
+              class="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between text-sm text-gray-500 gap-2">
+              <span>© 2017-2026. ООО "Olcha store"</span>
+              <span>Публичная оферта</span>
+              <span>Политика конфиденциальности</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+     <script src="./phone.js"></script>
+    <script src="./java.js"></script>
+</body>
+</html>

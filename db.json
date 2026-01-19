@@ -1,0 +1,10 @@
+{
+  "card": [
+    {
+      "id": 1,
+      "name": "Samsung Galaxy S24",
+      "price": 1200,
+      "img": "https://example.com/samsung-galaxy-s24.jpg"
+    }
+  ]
+}
